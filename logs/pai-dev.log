@@ -1,0 +1,68 @@
+[2025-08-30 10:48:28]|||{"logger":"com.bin.PaicodingWebApplication", "thread":"main", "msg":"Starting PaicodingWebApplication using Java 17.0.12 with PID 24748 (D:\repository\idea\myProject\paicoding\paicoding-web\target\classes started by 25311 in D:\repository\idea\myProject\paicoding)"}
+[2025-08-30 10:48:28]|||{"logger":"com.bin.PaicodingWebApplication", "thread":"main", "msg":"No active profile set, falling back to 1 default profile: "default""}
+[2025-08-30 10:48:29]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"main", "msg":"Multiple Spring Data modules found, entering strict repository configuration mode"}
+[2025-08-30 10:48:29]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"main", "msg":"Bootstrapping Spring Data Redis repositories in DEFAULT mode."}
+[2025-08-30 10:48:29]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"main", "msg":"Finished Spring Data repository scanning in 56 ms. Found 0 Redis repository interfaces."}
+[2025-08-30 10:48:30]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"main", "msg":"Tomcat initialized with port 8083 (http)"}
+[2025-08-30 10:48:30]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"main", "msg":"Initializing ProtocolHandler ["http-nio-8083"]"}
+[2025-08-30 10:48:30]|||{"logger":"o.a.catalina.core.StandardService", "thread":"main", "msg":"Starting service [Tomcat]"}
+[2025-08-30 10:48:30]|||{"logger":"o.a.catalina.core.StandardEngine", "thread":"main", "msg":"Starting Servlet engine: [Apache Tomcat/10.1.42]"}
+[2025-08-30 10:48:31]|||{"logger":"o.a.c.c.C.[Tomcat].[localhost].[/]", "thread":"main", "msg":"Initializing Spring embedded WebApplicationContext"}
+[2025-08-30 10:48:31]|||{"logger":"o.s.b.w.s.c.ServletWebServerApplicationContext", "thread":"main", "msg":"Root WebApplicationContext: initialization completed in 2536 ms"}
+[2025-08-30 10:48:34]|||{"logger":"o.s.v.b.OptionalValidatorFactoryBean", "thread":"main", "msg":"Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath."}
+[2025-08-30 10:48:35]|||{"logger":"o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration", "thread":"main", "msg":"Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)"}
+[2025-08-30 10:48:37]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"main", "msg":"Starting ProtocolHandler ["http-nio-8083"]"}
+[2025-08-30 10:48:37]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"main", "msg":"Tomcat started on port 8083 (http) with context path '/'"}
+[2025-08-30 10:48:38]|||{"logger":"com.bin.PaicodingWebApplication", "thread":"main", "msg":"Started PaicodingWebApplication in 10.122 seconds (process running for 11.617)"}
+[2025-08-30 10:48:38]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"main", "msg":"HikariPool-1 - Starting..."}
+[2025-08-30 10:48:39]|||{"logger":"com.zaxxer.hikari.pool.HikariPool", "thread":"main", "msg":"HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@542759f"}
+[2025-08-30 10:48:39]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"main", "msg":"HikariPool-1 - Start completed."}
+[2025-08-30 10:48:39]|||{"logger":"c.b.c.a.DynamicConfigContainer", "thread":"main", "msg":"配置刷新! 旧:{}, 新:{"view.site.starInfo":"## 该文档仅「二哥的编程星球」VIP 用户可见\n\n二哥的编程星球内容包括：\n\n1. 付费文档：技术派、MYDB 等项目配套的 120+篇教程查看权限\n2. 面试指南：校招、社招的 40 万+字面试求职攻略\n3. 智能助手：无限期使用派聪明 AI 助手，已对接讯飞星火和 ChatGPT双通道，不用花 1 分钱\n4. 专属问答：向二哥 1v1 发起提问，内容不限于 offer 选择、学习路线、职业规划等\n5. 简历修改：提供简历修改服务，附赠星球 100+优质简历模板可供参考\n6. 学习环境：打造一个沉浸式的学习环境，有一种高考冲刺、大学考研的氛围\n\n![](https://cdn.tobebetterjavaer.com/paicoding/153ba04898384c0c6b03dfe6ce1cbe76.jpg)\n\n\n> 步骤①：微信扫描上方二维码，点击「加入知识星球」按钮\n> 步骤②：访问星球置顶帖球友必看：https://t.zsxq.com/11rEo9Pdu 获取项目配套文档的语雀访问地址和密码\n\n\n"}"}
+[2025-08-30 10:48:47]|||{"logger":"o.a.c.c.C.[Tomcat].[localhost].[/]", "thread":"http-nio-8083-exec-1", "msg":"Initializing Spring DispatcherServlet 'dispatcherServlet'"}
+[2025-08-30 10:48:47]|||{"logger":"o.s.web.servlet.DispatcherServlet", "thread":"http-nio-8083-exec-1", "msg":"Initializing Servlet 'dispatcherServlet'"}
+[2025-08-30 10:48:47]|||{"logger":"o.s.web.servlet.DispatcherServlet", "thread":"http-nio-8083-exec-1", "msg":"Completed initialization in 1 ms"}
+[2025-08-30 10:48:49]|ac13086a.1756522127781.247481000||{"logger":"c.b.web.hook.filter.ReqRecordFilter", "thread":"http-nio-8083-exec-1", "msg":"/admin/login -> 请求构建耗时: 
+StopWatch '请求参数构建': running time = 2655 ms
+---------------------------------------------
+ms         %     Task name
+---------------------------------------------
+000000691  26%   traceId
+000000129  05%   请求基本信息
+000001834  69%   登录用户信息
+000000000  00%   回写traceId
+"}
+[2025-08-30 10:50:03]|||{"logger":"c.b.web.hook.filter.ReqRecordFilter", "thread":"http-nio-8083-exec-1", "msg":"/admin/login - cost:
+StopWatch '请求耗时': running time = 76480 ms
+---------------------------------------------
+ms         %     Task name
+---------------------------------------------
+000002725  04%   请求参数构建
+000000001  00%   cors
+000073750  96%   业务执行
+000000003  00%   输出请求日志
+"}
+[2025-08-30 10:50:29]|ac13086a.1756522229031.247481002||{"logger":"c.b.web.hook.filter.ReqRecordFilter", "thread":"http-nio-8083-exec-4", "msg":"/admin/info -> 请求构建耗时: 
+StopWatch '请求参数构建': running time = 29 ms
+---------------------------------------------
+ms         %     Task name
+---------------------------------------------
+000000000  02%   traceId
+000000000  00%   请求基本信息
+000000028  98%   登录用户信息
+000000000  00%   回写traceId
+"}
+[2025-08-30 10:50:50]|ac13086a.1756522229031.247481002||{"logger":"c.b.s.r.s.i.UserActivityRankServiceImpl", "thread":"http-nio-8083-exec-4", "msg":"活跃度更新加分! key#field = activity_rank_20250830#1, add = 1, newScore = 1.0"}
+[2025-08-30 10:50:50]|||{"logger":"c.b.web.hook.filter.ReqRecordFilter", "thread":"http-nio-8083-exec-4", "msg":"/admin/info - cost:
+StopWatch '请求耗时': running time = 21724 ms
+---------------------------------------------
+ms         %     Task name
+---------------------------------------------
+000000030  00%   请求参数构建
+000000000  00%   cors
+000021693  100%   业务执行
+000000000  00%   输出请求日志
+"}
+[2025-08-30 10:52:15]|||{"logger":"o.s.b.w.e.tomcat.GracefulShutdown", "thread":"SpringApplicationShutdownHook", "msg":"Commencing graceful shutdown. Waiting for active requests to complete"}
+[2025-08-30 10:52:15]|||{"logger":"o.s.b.w.e.tomcat.GracefulShutdown", "thread":"tomcat-shutdown", "msg":"Graceful shutdown complete"}
+[2025-08-30 10:52:15]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"SpringApplicationShutdownHook", "msg":"HikariPool-1 - Shutdown initiated..."}
+[2025-08-30 10:52:15]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"SpringApplicationShutdownHook", "msg":"HikariPool-1 - Shutdown completed."}

@@ -1,0 +1,2 @@
+[2025-08-30 10:50:03|ac13086a.1756522127781.247481000|] - method=POST; remoteIp=172.19.8.106; agent=PostmanRuntime/7.45.0; user=1; uri=/admin/login; payload=null; cost=76480
+[2025-08-30 10:50:50|ac13086a.1756522229031.247481002|] - method=GET; remoteIp=172.19.8.106; agent=PostmanRuntime/7.45.0; user=1; uri=/admin/info; payload=null; cost=21725
