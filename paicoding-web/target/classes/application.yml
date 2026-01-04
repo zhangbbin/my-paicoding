@@ -1,0 +1,93 @@
+server:
+  port: 8083
+  servlet:
+    session:
+      timeout: 5m # 设置session的有效期为五分钟
+  compression:
+    enabled: true # 开启返回结果压缩，减少传输耗时
+    min-response-size: 2KB
+
+spring:
+  application:
+    name: paicoding
+  datasource:
+    url: jdbc:mysql://localhost:3306/pai_coding?characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: zhangbin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    servlet:
+      multipart:
+        max-file-size: 2MB
+        max-request-size: 5MB
+  data:
+    redis:
+      host: 101.35.51.239
+      port: 6379
+      password:
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: 100ms
+  elasticsearch:
+    uris: http://101.35.51.239:9200 #  这里还要注意是https还是http协议
+  #    username: elastic #如果有账号密码就要配置账号密码，否则可以不配置
+  #    password: 123456
+    connectionTimeout: 1000 # 连接超时时间
+    socket-timeout: 30000   # socket 连接超时时间
+
+# mybatis 相关统一配置
+mybatis-plus:
+  configuration:
+    #开启下划线转驼峰
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# springdoc-openapi项目配置
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+  group-configs:
+    - group: 'admin'
+      paths-to-match: '/**'
+      packages-to-scan: com.bin.web.admin
+    - group: 'front'
+      paths-to-match: '/**'
+      packages-to-scan: com.bin.web.front
+
+# knife4j
+knife4j:
+  enable: true
+  setting:
+    language: zh-CN
+
+security:
+  salt: tech_π # 密码加盐, 更安全的做法是每个用户的密码使用独立的盐，并将其保存在用户表中
+  salt-index: 3 # 盐插入的位置
+
+paicoding:
+  sensitive: # 敏感词校验相关配置
+    enable: true
+    deny: # 自定义的敏感词，英文逗号分割
+    allow: 国,制作,码,亚洲,中国,公司,简历,性,国研,鬼,国庆,用户,扑克,法,鲁迅,祖国,口,色,俄罗斯 # 自定义的非敏感词，英文逗号分割
+  jwt:
+    issuer: pai_coding # 签发者
+    secret: hello_world # 签名密钥
+    expire: 2592000000 # jwt的有效期，默认30天
+
+env:
+  name: dev
+
+logging:
+  level:
+    com.bin.service.rank.service.impl.*: debug # 指定具体包下的日志输出级别
+    org:
+      springframework:
+        web:
+          servlet:
+            handler.*: info # 定位为啥无妨访问swagger-ui时，可以把这个日志输出级别设置debug
